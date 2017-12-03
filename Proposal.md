@@ -22,6 +22,8 @@ Society of Tomorrow will require the following for comprehensive implementation:
 
 ### Wireframes
 
+![wireframes](https://raw.githubusercontent.com/tocarevmax/Society-of-Tomorrow/master/docs/wireframes/main.png)
+
 ### Architecture and Technologies
 
 ### Implementation Timeline
