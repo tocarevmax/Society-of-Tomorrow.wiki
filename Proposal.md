@@ -15,7 +15,7 @@ Society of Tomorrow will require the following for comprehensive implementation:
 - [ ] Properly structured AJAX queries to U.S. Census Bureau's API endpoint.
 - [ ] Conversion of raw JSON into data-set ready to be fed into a chart algorithm.
 - [ ] Mapping and rendering of a chart using D3.js library with an ability to re-render when new data is passed.
-- [ ] Triggered animation causing timed re-rendering of the chart that would present population distribution starting with the earliest year available and into 2050.
+- [ ] Triggered animation causing timed re-rendering of the chart that would visualize population distribution and its comparison starting with the earliest year available and into 2050.
 - [ ] Start, pause, restart the animation.
 - [ ] Manual selection of a year using slider.
 - [ ] Hover over slice of chart showing numbers behind the calculation.
