@@ -1,5 +1,5 @@
 # Society of Tomorrow
-## _Evolution of population visualized_
+#### _Evolution of population visualized_
 
 ### Background and Overview
 
