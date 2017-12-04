@@ -45,9 +45,9 @@ Society of Tomorrow will be implemented using the following technologies:
 
 **Day 1**: Setup and study Intro to D3.
 
-- [] Complete Intro to D3 workshop.
-- [] Setup basic file-structure: index.html, `webpack.config.js`, `package.json`.
-- [] Start developing chart.
+- [ ] Complete Intro to D3 workshop.
+- [ ] Setup basic file-structure: index.html, `webpack.config.js`, `package.json`.
+- [ ] Start developing chart.
 
 **Day 2**: Deep dive into D3
 
