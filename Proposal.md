@@ -68,3 +68,7 @@ Society of Tomorrow will be implemented using the following technologies:
 
 ### Bonus features
 
+There is a number of exciting future development opportunities that this project presents:
+
+- [ ] Separate _Total population_ chart demonstrating increase/decline of total population over decades.
+- [ ] Animated comparison of population distribution of the largest countries in the world for a year of interest.
