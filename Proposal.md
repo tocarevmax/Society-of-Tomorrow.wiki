@@ -51,19 +51,20 @@ Society of Tomorrow will be implemented using the following technologies:
 
 **Day 2**: Deep dive into D3
 
-- [] Plot and map chart.
-- [] Get core functionality of the graph working.
+- [ ] Plot and map chart.
+- [ ] Get core functionality of the graph working.
 
 **Day 3**: Animation
 
-- [] Slider.
-- [] Re-rendering.
+- [ ] Slider.
+- [ ] Re-rendering.
+- [ ] Play, pause, reset, back, forward.
 
 **Day 4**: Country search
 
-- [] Review and improve work done on days 2 & 3.
-- [] Auto-complete search field.
-- [] Polishing
+- [ ] Review and improve work done on days 2 & 3.
+- [ ] Auto-complete search field.
+- [ ] Polishing
 
 ### Bonus features
 
