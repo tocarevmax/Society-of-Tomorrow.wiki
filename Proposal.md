@@ -36,8 +36,34 @@ Society of Tomorrow will be implemented using the following technologies:
 ### Implementation Timeline
 
 **Over the weekend**:
-- [x] Finished momentum collision physics on my version of the Asteroids project
-- [x] Completed WebAudioAPI Tutorial and loaded basic sound from static assets
 
+- [x] Conceptualizing, wireframes and planning.
+- [x] Choosing appropriate technologies.
+- [x] Obtaining API key at U.S. Census Bureau.
+- [x] Writing and testing required AJAX requests.
+- [x] Overview and intro to D3.js
+
+**Day 1**: Setup and study Intro to D3.
+
+- [] Complete Intro to D3 workshop.
+- [] Setup basic file-structure: index.html, `webpack.config.js`, `package.json`.
+- [] Start developing chart.
+
+**Day 2**: Deep dive into D3
+
+- [] Plot and map chart.
+- [] Get core functionality of the graph working.
+
+**Day 3**: Animation
+
+- [] Slider.
+- [] Re-rendering.
+
+**Day 4**: Country search
+
+- [] Review and improve work done on days 2 & 3.
+- [] Auto-complete search field.
+- [] Polishing
 
 ### Bonus features
+
