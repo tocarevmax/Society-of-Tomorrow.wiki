@@ -26,6 +26,18 @@ Society of Tomorrow will require the following for comprehensive implementation:
 
 ### Architecture and Technologies
 
+Society of Tomorrow will be implemented using the following technologies:
+
+- Vanilla JavaScript for main structure and data parsing,
+- `JQuery` for fetching API data through AJAX requests,
+- `D3.js` for DOM manipulation and rendering,
+- `Webpack` to bundle up JavaScript file tree.
+
 ### Implementation Timeline
+
+**Over the weekend**:
+- [x] Finished momentum collision physics on my version of the Asteroids project
+- [x] Completed WebAudioAPI Tutorial and loaded basic sound from static assets
+
 
 ### Bonus features
