@@ -25,6 +25,10 @@ Society of Tomorrow incorporates the following features:
 <img width="100%" height="100%" src="https://github.com/tocarevmax/Society-of-Tomorrow/blob/master/docs/animation.gif" />
 </p>
 
+
+***
+
+
 ### Architecture and Technologies
 
 Society of Tomorrow was implemented using the following technologies:
