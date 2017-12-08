@@ -20,7 +20,7 @@ Society of Tomorrow incorporates the following features:
 ### Demo
 
 <p align="center">
-<img width="100%" height="100%" src="https://github.com/tocarevmax/DrumKick/blob/master/docs/screenshots/03_search_640px_frame_high.gif" />
+<img width="100%" height="100%" src="https://github.com/tocarevmax/Society-of-Tomorrow/blob/master/docs/animation.gif" />
 </p>
 
 ### Architecture and Technologies
