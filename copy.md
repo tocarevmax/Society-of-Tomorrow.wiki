@@ -18,7 +18,7 @@ Society of Tomorrow incorporates the following features:
 * Tooltip appearing when hovering over slice of chart that shows numbers behind the calculation.
 
 
-### 
+***
 
 
 <p align="center">
