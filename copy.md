@@ -19,7 +19,9 @@ Society of Tomorrow incorporates the following features:
 
 ### Demo
 
-![wireframes](https://raw.githubusercontent.com/tocarevmax/Society-of-Tomorrow/master/docs/wireframes/main.png)
+<p align="center">
+<img width="50%" height="50%" src="https://raw.githubusercontent.com/tocarevmax/DrumKick/master/docs/screenshots/07_reducer.png" />
+</p>
 
 ### Architecture and Technologies
 
