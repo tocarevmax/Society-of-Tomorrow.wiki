@@ -17,7 +17,7 @@ Society of Tomorrow incorporates the following features:
 * Smooth transition on re-rendering.
 * Tooltip appearing when hovering over slice of chart that shows numbers behind the calculation.
 
-### Demo
+
 
 <p align="center">
 <img width="100%" height="100%" src="https://github.com/tocarevmax/Society-of-Tomorrow/blob/master/docs/animation.gif" />
