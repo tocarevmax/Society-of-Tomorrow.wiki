@@ -11,11 +11,11 @@ Society of Tomorrow is an animated demonstration of how composition of a country
 
 Society of Tomorrow incorporates the following features:
 
-- [ ] AJAX queries to U.S. Census Bureau's API endpoint.
-- [ ] Parsing of data received from the API into data-set ready to be fed into a chart algorithm.
-- [ ] Mapping, scaling and rendering of a chart using D3.js library with an ability to re-render when new data is passed.
-- [ ] Triggered animation causing timed re-rendering of the chart that would visualize how one country's population distribution compares to the other.
-- [ ] Tooltip appearing on hover over slice of chart showing numbers behind the calculation.
+* AJAX queries to U.S. Census Bureau's API endpoint.
+* Parsing of data received from the API into data-set ready to be fed into a chart algorithm.
+* Mapping, scaling and rendering of a chart using D3.js library with an ability to re-render when new data is passed.
+* Triggered animation causing timed re-rendering of the chart that would visualize how one country's population distribution compares to the other.
+* Tooltip appearing on hover over slice of chart showing numbers behind the calculation.
 
 ### Demo
 
