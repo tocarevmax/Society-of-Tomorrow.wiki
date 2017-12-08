@@ -26,7 +26,7 @@ Society of Tomorrow incorporates the following features:
 </p>
 
 
-***
+###
 
 
 ### Architecture and Technologies
