@@ -14,6 +14,7 @@ Society of Tomorrow incorporates the following features:
 * AJAX queries to U.S. Census Bureau's API endpoint.
 * Parsing of data received from the API into data-set ready to be fed into a chart algorithm.
 * Mapping, scaling and rendering of a chart using D3.js library with an ability to re-render when new data is passed.
+* Smooth transition on re-rendering.
 * Tooltip appearing on hover over slice of chart showing numbers behind the calculation.
 
 ### Demo
