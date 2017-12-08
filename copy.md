@@ -28,6 +28,10 @@ Society of Tomorrow incorporates the following features:
 
 ###
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/tocarevmax/Society-of-Tomorrow/master/docs/tooltip.png" />
+</p>
+
 
 ### Architecture and Technologies
 
